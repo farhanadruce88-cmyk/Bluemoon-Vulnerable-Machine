@@ -18,7 +18,7 @@ This report documents the end-to-end exploitation and remediation analysis of th
 ## Phase 1: Reconnaissance & Service Enumeration
 To begin the assessment, I performed network discovery from Kali Linux to locate active hosts in the lab environment before running targeted service enumeration against **BlueMoon: 2021** (`192.168.56.102`). Service fingerprinting identified FTP (`vsftpd 3.0.3` on port 21), SSH (`OpenSSH 7.9p1` on port 22), and HTTP (`Apache httpd 2.4.38` on port 80), establishing clear entry points for web, file-transfer, and authentication testing.
 
-![Host Discovery Scan](<screenshots/Screenshot 2026-12-05 153345.png>)
+![Host Discovery Scan](<screenshots/Screenshot 2026-12-05 154945.png/Screenshot 2026-12-05 164139.png>)
 
 - **Finding Analysis:** Having an HTTP service on port 80 alongside an FTP service on port 21 and SSH on port 22 suggested checking for web-exposed hints or credentials first, followed by testing any discovered service accounts.
 
